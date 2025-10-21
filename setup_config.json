@@ -1,0 +1,32 @@
+{
+    "system_packages": [
+        "curl",
+        "wget",
+        "git",
+        "vim",
+        "htop",
+        "build-essential",
+        "python3",
+        "python3-pip"
+    ],
+    "snap_apps": [
+        "vscode",
+        "spotify",
+        "vlc",
+        "discord"
+    ],
+    "python_packages": [
+        "requests",
+        "flask",
+        "numpy",
+        "pandas",
+        "matplotlib",
+        "jupyter",
+        "virtualenv"
+    ],
+    "other": [
+        ["Google Chrome", "wget -q -O - https://dl.google.com/linux/linux_signing_key.pub | sudo apt-key add - && echo 'deb [arch=amd64] http://dl.google.com/linux/chrome/deb/ stable main' | sudo tee /etc/apt/sources.list.d/google-chrome.list && sudo apt update && sudo apt install google-chrome-stable -y"],
+        ["Docker", "curl -fsSL https://get.docker.com -o get-docker.sh && sudo sh get-docker.sh"],
+        ["Node.js", "curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash - && sudo apt-get install -y nodejs"]
+    ]
+}
